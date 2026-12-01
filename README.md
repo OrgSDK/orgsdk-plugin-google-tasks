@@ -41,6 +41,7 @@ are required independently of installing this package.
 ## Example action
 
 ```typescript
+// See which task lists belong to the connected Google account.
 return await googleTasks.listTaskLists({});
 ```
 
